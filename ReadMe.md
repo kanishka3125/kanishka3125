@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me
 ### 👋 Hey, I'm Kanishka!<br><br>🎓 Pre-final Year B.Tech CSE (AI & ML) Student at SRM Institute of Science and Technology.<br><br>🤖 Passionate about **Artificial Intelligence, Machine Learning, and Agentic AI**.<br><br>💻 I enjoy building intelligent applications, experimenting with emerging technologies, and turning innovative ideas into practical solutions.<br><br>🚀 Currently exploring:<br>- Generative AI & Agentic AI<br>- Machine Learning & Deep Learning<br>- Data Structures & Algorithms<br>- Full-Stack Development<br>- AI-powered real-world applications<br><br>🌱 Always learning, building, and contributing to meaningful projects.<br><br>💡 **My goal:** Build technology that solves real-world problems and creates meaningful impact.<br><br>📫 Let's connect, collaborate, and build something innovative!
 
 
@@ -12,8 +12,6 @@
 ![](https://streak-stats.demolab.com/?user=kanishka3125&theme=ayu-mirage&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kanishka3125&theme=ayu-mirage&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kanishka3125&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
